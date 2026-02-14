@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>El planeta que dejaremos a las futuras generaciones</h2>
+
+<img src="{{ url_for('static', filename='images/futuro.jpg') }}"
+     class="img-fluid rounded mb-3">
+
+<p>
+Las decisiones que tomamos hoy impactarán directamente la calidad de vida del mañana.
+</p>
+{% endblock %}
